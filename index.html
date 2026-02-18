@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            width: 1200px;
+            margin: auto;
+        }
+
+        .checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+
+        input,select {
+            width: 400px;
+            height: 40px;
+            padding-left: 10px;
+        }
+
+        button {
+            width: 415px;
+            height: 40px;
+            background-color: rgb(165, 134, 42);
+        }
+        #output{
+              margin-top: 20px;
+            background-color: azure;
+            padding: 10px;
+            width: 400px;display: flex;align-items: center; justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div class="checklist">
+            <input type="text" placeholder="Ad və soyad" id="name">
+            <select id="eat">
+                <option value="10">Dolma - 10 AZN</option>
+                <option value="12">Plov - 12 AZN</option>
+                <option value="13">Kabab - 13 AZN</option>
+                 <option value="6">Makaron - 6 AZN</option>
+                  <option value="9">Xaş - 9 AZN</option>
+                 <option value="8">Xəngəl - 8 AZN</option>
+            </select>
+            <input type="number" placeholder="Yemək sayı" id="number">
+            <select id="drink">
+                <option value="3">Cola - 3 AZN</option>
+                <option value="3">Fanta - 3 AZN</option>
+                <option value="2">Ayran - 2 AZN</option>
+                <option value="1.5">Çöplü sok - 1.50 AZN</option>
+                <option value="2">Akroşka - 2 AZN</option>
+                <option value="3">Cappy - 3 AZN</option>
+            </select>
+            <input type="number" placeholder="İçki sayı" id="nmbr">
+            <button onclick="accept()">Qəbzi ver</button>
+            <h3 id="output"></h3>
+        </div>
+    </div>
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
